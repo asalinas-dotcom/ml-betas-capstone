@@ -1,0 +1,54 @@
+{
+ "us_lm": {
+  "one_fit_s": 1.0755884000100195,
+  "fits_per_year": 1,
+  "hours_all_years": 0.0010592916060704737
+ },
+ "us_enet": {
+  "one_fit_s": 3.0044323000183795,
+  "fits_per_year": 60,
+  "hours_all_years": 0.17753463591017699
+ },
+ "us_rf": {
+  "one_fit_s": 42.83227389998501,
+  "fits_per_year": 15,
+  "hours_all_years": 6.960244508747564
+ },
+ "us_gbrt": {
+  "one_fit_s": 11.147769100003643,
+  "fits_per_year": 15,
+  "hours_all_years": 1.811512478750592
+ },
+ "us_nn1": {
+  "one_fit_s": 25.78524299999117,
+  "fits_per_year": 14,
+  "hours_all_years": 0.35552380499987823
+ },
+ "us_total_hours": 9.305874720014282,
+ "jp_lm": {
+  "one_fit_s": 0.451168300001882,
+  "fits_per_year": 1,
+  "hours_all_years": 0.00020507650000085547
+ },
+ "jp_enet": {
+  "one_fit_s": 3.557667599990964,
+  "fits_per_year": 60,
+  "hours_all_years": 0.09702729818157174
+ },
+ "jp_rf": {
+  "one_fit_s": 26.904774499998894,
+  "fits_per_year": 15,
+  "hours_all_years": 2.017858087499917
+ },
+ "jp_gbrt": {
+  "one_fit_s": 18.78287390002515,
+  "fits_per_year": 15,
+  "hours_all_years": 1.4087155425018865
+ },
+ "jp_nn1": {
+  "one_fit_s": 18.281659799977206,
+  "fits_per_year": 14,
+  "hours_all_years": 0.11633783509076404
+ },
+ "jp_total_hours": 3.64014383977414
+}

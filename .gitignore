@@ -1,0 +1,20 @@
+# licensed and large data: never commit (CRSP, Compustat, Bloomberg)
+/data/
+/Data_Bloomberg/
+*.xlsx
+*.parquet
+# environment
+.venv/
+__pycache__/
+.pytest_cache/
+.pgpass
+outputs/forecasts/
+
+# paper and its asset generator are kept out of the repository (submitted separately)
+/paper/
+scripts/13_make_paper_assets.py
+src/evaluation/paper_assets.py
+
+# not for publication: the original article (copyrighted) and personal notes
+estimating-stock-market-betas-via-machine-learning.pdf
+handover_*.md

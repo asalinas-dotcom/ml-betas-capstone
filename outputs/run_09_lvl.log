@@ -1,0 +1,535 @@
+﻿START 2026-12-06 13:05:55
+historical betas enter as: level -> forecasts in <model>_lvl
+2026-12-06 13:05:58,634 INFO src.models.run: jp lm: 18 of 18 years to fit
+2026-12-06 13:06:05,379 INFO src.models.run: jp lm 2007: 4s, {}
+2026-12-06 13:06:06,023 INFO src.models.run: jp lm 2008: 4s, {}
+2026-12-06 13:06:06,212 INFO src.models.run: jp lm 2009: 5s, {}
+2026-12-06 13:06:06,333 INFO src.models.run: jp lm 2010: 4s, {}
+2026-12-06 13:06:06,503 INFO src.models.run: jp lm 2011: 5s, {}
+2026-12-06 13:06:06,630 INFO src.models.run: jp lm 2012: 5s, {}
+2026-12-06 13:06:06,838 INFO src.models.run: jp lm 2013: 5s, {}
+2026-12-06 13:06:06,900 INFO src.models.run: jp lm 2014: 5s, {}
+2026-12-06 13:06:06,992 INFO src.models.run: jp lm 2015: 5s, {}
+2026-12-06 13:06:07,228 INFO src.models.run: jp lm 2016: 6s, {}
+2026-12-06 13:06:07,349 INFO src.models.run: jp lm 2017: 6s, {}
+2026-12-06 13:06:07,374 INFO src.models.run: jp lm 2018: 6s, {}
+2026-12-06 13:06:07,397 INFO src.models.run: jp lm 2019: 6s, {}
+2026-12-06 13:06:07,448 INFO src.models.run: jp lm 2020: 6s, {}
+2026-12-06 13:06:08,840 INFO src.models.run: jp lm 2021: 3s, {}
+2026-12-06 13:06:08,895 INFO src.models.run: jp lm 2022: 2s, {}
+2026-12-06 13:06:08,952 INFO src.models.run: jp lm 2023: 2s, {}
+2026-12-06 13:06:09,065 INFO src.models.run: jp lm 2024: 2s, {}
+2026-12-06 13:06:09,253 INFO src.models.run: jp enet: 18 of 18 years to fit
+2026-12-06 13:06:52,984 INFO src.models.run: jp enet 2007: 44s, {'alpha': 1.0, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:06:54,684 INFO src.models.run: jp enet 2008: 45s, {'alpha': 0.0206913808111479, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 13:07:02,583 INFO src.models.run: jp enet 2009: 53s, {'alpha': 0.0011288378916846883, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 13:07:11,628 INFO src.models.run: jp enet 2010: 62s, {'alpha': 0.00026366508987303583, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:12,133 INFO src.models.run: jp enet 2011: 63s, {'alpha': 0.14384498882876628, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:12,166 INFO src.models.run: jp enet 2012: 62s, {'alpha': 0.05455594781168514, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 13:07:12,203 INFO src.models.run: jp enet 2013: 56s, {'alpha': 0.0001, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:12,232 INFO src.models.run: jp enet 2014: 58s, {'alpha': 0.03359818286283781, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 13:07:13,215 INFO src.models.run: jp enet 2015: 64s, {'alpha': 0.03359818286283781, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 13:07:13,249 INFO src.models.run: jp enet 2016: 63s, {'alpha': 0.05455594781168514, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 13:07:14,706 INFO src.models.run: jp enet 2017: 65s, {'alpha': 1.0, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:16,360 INFO src.models.run: jp enet 2018: 67s, {'alpha': 0.23357214690901212, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:18,500 INFO src.models.run: jp enet 2019: 69s, {'alpha': 0.05455594781168514, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 13:07:19,694 INFO src.models.run: jp enet 2020: 70s, {'alpha': 1.0, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:27,623 INFO src.models.run: jp enet 2021: 34s, {'alpha': 0.08858667904100823, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:27,638 INFO src.models.run: jp enet 2022: 32s, {'alpha': 0.007847599703514606, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:29,180 INFO src.models.run: jp enet 2023: 26s, {'alpha': 0.0001, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:30,631 INFO src.models.run: jp enet 2024: 24s, {'alpha': 0.3792690190732246, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 13:07:30,825 INFO src.models.run: jp rf: 18 of 18 years to fit
+2026-12-06 13:09:29,712 INFO src.models.run: jp rf 2007: 119s, {'max_depth': 10, 'max_features': 40, 'n_trees': 50}
+2026-12-06 13:11:33,411 INFO src.models.run: jp rf 2008: 124s, {'max_depth': 2, 'max_features': 40, 'n_trees': 25}
+2026-12-06 13:13:43,631 INFO src.models.run: jp rf 2009: 130s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 13:16:00,368 INFO src.models.run: jp rf 2010: 137s, {'max_depth': 10, 'max_features': 40, 'n_trees': 300}
+2026-12-06 13:18:24,556 INFO src.models.run: jp rf 2011: 144s, {'max_depth': 10, 'max_features': 30, 'n_trees': 500}
+2026-12-06 13:20:55,060 INFO src.models.run: jp rf 2012: 150s, {'max_depth': 2, 'max_features': 20, 'n_trees': 500}
+2026-12-06 13:23:29,826 INFO src.models.run: jp rf 2013: 155s, {'max_depth': 10, 'max_features': 20, 'n_trees': 100}
+2026-12-06 13:26:09,521 INFO src.models.run: jp rf 2014: 160s, {'max_depth': 10, 'max_features': 20, 'n_trees': 500}
+2026-12-06 13:28:53,406 INFO src.models.run: jp rf 2015: 164s, {'max_depth': 2, 'max_features': 20, 'n_trees': 500}
+2026-12-06 13:31:40,843 INFO src.models.run: jp rf 2016: 167s, {'max_depth': 10, 'max_features': 30, 'n_trees': 300}
+2026-12-06 13:34:31,972 INFO src.models.run: jp rf 2017: 171s, {'max_depth': 10, 'max_features': 20, 'n_trees': 100}
+2026-12-06 13:37:26,622 INFO src.models.run: jp rf 2018: 175s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 13:40:25,669 INFO src.models.run: jp rf 2019: 179s, {'max_depth': 2, 'max_features': 30, 'n_trees': 50}
+2026-12-06 13:43:29,482 INFO src.models.run: jp rf 2020: 184s, {'max_depth': 10, 'max_features': 30, 'n_trees': 50}
+2026-12-06 13:46:39,822 INFO src.models.run: jp rf 2021: 190s, {'max_depth': 8, 'max_features': 30, 'n_trees': 25}
+2026-12-06 13:49:55,160 INFO src.models.run: jp rf 2022: 195s, {'max_depth': 10, 'max_features': 20, 'n_trees': 50}
+2026-12-06 13:53:15,536 INFO src.models.run: jp rf 2023: 200s, {'max_depth': 10, 'max_features': 30, 'n_trees': 25}
+2026-12-06 13:56:41,691 INFO src.models.run: jp rf 2024: 206s, {'max_depth': 10, 'max_features': 30, 'n_trees': 300}
+2026-12-06 13:56:41,876 INFO src.models.run: jp gbrt: 18 of 18 years to fit
+2026-12-06 13:58:40,489 INFO src.models.run: jp gbrt 2007: 119s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 473}
+2026-12-06 14:00:42,136 INFO src.models.run: jp gbrt 2008: 122s, {'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 26}
+2026-12-06 14:02:48,291 INFO src.models.run: jp gbrt 2009: 126s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 490}
+2026-12-06 14:05:00,510 INFO src.models.run: jp gbrt 2010: 132s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 487}
+2026-12-06 14:07:47,821 INFO src.models.run: jp gbrt 2011: 167s, {'max_depth': 4, 'learning_rate': 0.1, 'n_trees': 263}
+2026-12-06 14:10:40,131 INFO src.models.run: jp gbrt 2012: 172s, {'max_depth': 1, 'learning_rate': 0.05, 'n_trees': 30}
+2026-12-06 14:13:36,590 INFO src.models.run: jp gbrt 2013: 176s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 443}
+2026-12-06 14:16:36,654 INFO src.models.run: jp gbrt 2014: 180s, {'max_depth': 5, 'learning_rate': 0.01, 'n_trees': 188}
+2026-12-06 14:19:40,943 INFO src.models.run: jp gbrt 2015: 184s, {'max_depth': 3, 'learning_rate': 0.1, 'n_trees': 10}
+2026-12-06 14:22:49,623 INFO src.models.run: jp gbrt 2016: 189s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 11}
+2026-12-06 14:26:02,830 INFO src.models.run: jp gbrt 2017: 193s, {'max_depth': 3, 'learning_rate': 0.05, 'n_trees': 499}
+2026-12-06 14:29:20,498 INFO src.models.run: jp gbrt 2018: 198s, {'max_depth': 4, 'learning_rate': 0.1, 'n_trees': 428}
+2026-12-06 14:32:42,668 INFO src.models.run: jp gbrt 2019: 202s, {'max_depth': 4, 'learning_rate': 0.1, 'n_trees': 498}
+2026-12-06 14:36:08,784 INFO src.models.run: jp gbrt 2020: 206s, {'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 413}
+2026-12-06 14:39:40,214 INFO src.models.run: jp gbrt 2021: 211s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 89}
+2026-12-06 14:43:16,228 INFO src.models.run: jp gbrt 2022: 216s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 497}
+2026-12-06 14:46:57,148 INFO src.models.run: jp gbrt 2023: 221s, {'max_depth': 4, 'learning_rate': 0.1, 'n_trees': 498}
+2026-12-06 14:50:43,252 INFO src.models.run: jp gbrt 2024: 226s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 499}
+2026-12-06 14:50:43,532 INFO src.models.run: jp nn1: 18 of 18 years to fit
+2026-12-06 14:53:04,221 INFO src.models.run: jp nn1 2007: 136s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:53:41,577 INFO src.models.run: jp nn1 2008: 173s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 14:53:41,592 INFO src.models.run: jp nn1 2009: 115s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 14:53:42,321 INFO src.models.run: jp nn1 2010: 174s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 14:53:49,900 INFO src.models.run: jp nn1 2011: 182s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:53:49,915 INFO src.models.run: jp nn1 2012: 148s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:53:49,929 INFO src.models.run: jp nn1 2013: 139s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:53:49,943 INFO src.models.run: jp nn1 2014: 178s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:53:54,043 INFO src.models.run: jp nn1 2015: 186s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:54:18,604 INFO src.models.run: jp nn1 2016: 210s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 14:54:18,620 INFO src.models.run: jp nn1 2017: 168s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 14:54:23,086 INFO src.models.run: jp nn1 2018: 215s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:54:23,098 INFO src.models.run: jp nn1 2019: 176s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:54:23,113 INFO src.models.run: jp nn1 2020: 197s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:54:56,659 INFO src.models.run: jp nn1 2021: 134s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 14:56:40,459 INFO src.models.run: jp nn1 2022: 216s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:56:40,473 INFO src.models.run: jp nn1 2023: 188s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:56:58,644 INFO src.models.run: jp nn1 2024: 222s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:56:58,826 INFO src.models.run: jp nn2: 18 of 18 years to fit
+2026-12-06 14:59:25,720 INFO src.models.run: jp nn2 2007: 147s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:59:48,620 INFO src.models.run: jp nn2 2008: 170s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 14:59:48,637 INFO src.models.run: jp nn2 2009: 165s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:36,794 INFO src.models.run: jp nn2 2010: 218s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:36,808 INFO src.models.run: jp nn2 2011: 173s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:00:36,821 INFO src.models.run: jp nn2 2012: 163s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:36,836 INFO src.models.run: jp nn2 2013: 150s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:00:36,849 INFO src.models.run: jp nn2 2014: 189s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:36,863 INFO src.models.run: jp nn2 2015: 205s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:45,565 INFO src.models.run: jp nn2 2016: 227s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:00:45,577 INFO src.models.run: jp nn2 2017: 204s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:45,591 INFO src.models.run: jp nn2 2018: 226s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:45,603 INFO src.models.run: jp nn2 2019: 200s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:00:46,065 INFO src.models.run: jp nn2 2020: 227s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:01:45,789 INFO src.models.run: jp nn2 2021: 140s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:04:16,467 INFO src.models.run: jp nn2 2022: 287s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:04:16,480 INFO src.models.run: jp nn2 2023: 192s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:04:16,492 INFO src.models.run: jp nn2 2024: 243s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:04:16,674 INFO src.models.run: jp nn3: 18 of 18 years to fit
+2026-12-06 15:07:30,911 INFO src.models.run: jp nn3 2007: 194s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:07:34,058 INFO src.models.run: jp nn3 2008: 197s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:07:34,073 INFO src.models.run: jp nn3 2009: 185s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:07:51,813 INFO src.models.run: jp nn3 2010: 215s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:08:10,929 INFO src.models.run: jp nn3 2011: 234s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:08:10,943 INFO src.models.run: jp nn3 2012: 204s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:08:10,957 INFO src.models.run: jp nn3 2013: 177s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:08:10,971 INFO src.models.run: jp nn3 2014: 216s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:08:10,984 INFO src.models.run: jp nn3 2015: 231s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:08:33,132 INFO src.models.run: jp nn3 2016: 256s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:08:33,144 INFO src.models.run: jp nn3 2017: 242s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:08:33,156 INFO src.models.run: jp nn3 2018: 241s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:08:33,169 INFO src.models.run: jp nn3 2019: 250s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:08:33,182 INFO src.models.run: jp nn3 2020: 254s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:09:53,626 INFO src.models.run: jp nn3 2021: 160s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:13:03,873 INFO src.models.run: jp nn3 2022: 342s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:13:03,885 INFO src.models.run: jp nn3 2023: 214s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:13:03,897 INFO src.models.run: jp nn3 2024: 256s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:13:04,081 INFO src.models.run: jp nn4: 18 of 18 years to fit
+2026-12-06 15:16:42,458 INFO src.models.run: jp nn4 2007: 218s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:16:49,847 INFO src.models.run: jp nn4 2008: 226s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:16:49,863 INFO src.models.run: jp nn4 2009: 215s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:15,989 INFO src.models.run: jp nn4 2010: 312s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:18:16,002 INFO src.models.run: jp nn4 2011: 243s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:16,013 INFO src.models.run: jp nn4 2012: 222s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:16,025 INFO src.models.run: jp nn4 2013: 198s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:16,037 INFO src.models.run: jp nn4 2014: 248s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:16,049 INFO src.models.run: jp nn4 2015: 267s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:16,061 INFO src.models.run: jp nn4 2016: 272s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:16,073 INFO src.models.run: jp nn4 2017: 249s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:18:30,804 INFO src.models.run: jp nn4 2018: 324s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:30,818 INFO src.models.run: jp nn4 2019: 260s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:18:30,830 INFO src.models.run: jp nn4 2020: 281s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:19:15,187 INFO src.models.run: jp nn4 2021: 173s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:22:36,011 INFO src.models.run: jp nn4 2022: 356s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:22:36,024 INFO src.models.run: jp nn4 2023: 256s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:22:36,037 INFO src.models.run: jp nn4 2024: 319s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:22:36,220 INFO src.models.run: jp nn5: 18 of 18 years to fit
+2026-12-06 15:26:50,836 INFO src.models.run: jp nn5 2007: 254s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:26:53,747 INFO src.models.run: jp nn5 2008: 257s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:26:53,763 INFO src.models.run: jp nn5 2009: 211s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:28,170 INFO src.models.run: jp nn5 2010: 292s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:28,184 INFO src.models.run: jp nn5 2011: 265s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:28,199 INFO src.models.run: jp nn5 2012: 242s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:28,211 INFO src.models.run: jp nn5 2013: 217s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:32,320 INFO src.models.run: jp nn5 2014: 293s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:27:35,820 INFO src.models.run: jp nn5 2015: 297s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:55,022 INFO src.models.run: jp nn5 2016: 316s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:27:55,035 INFO src.models.run: jp nn5 2017: 291s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:28:27,898 INFO src.models.run: jp nn5 2018: 349s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:28:27,910 INFO src.models.run: jp nn5 2019: 299s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:28:27,923 INFO src.models.run: jp nn5 2020: 326s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:29:35,713 INFO src.models.run: jp nn5 2021: 208s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:32:30,386 INFO src.models.run: jp nn5 2022: 377s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:32:30,399 INFO src.models.run: jp nn5 2023: 323s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 15:32:30,412 INFO src.models.run: jp nn5 2024: 306s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 15:32:38,669 INFO src.models.run: us lm: 39 of 39 years to fit
+2026-12-06 15:32:45,198 INFO src.models.run: us lm 1981: 4s, {}
+2026-12-06 15:32:45,279 INFO src.models.run: us lm 1982: 4s, {}
+2026-12-06 15:32:45,322 INFO src.models.run: us lm 1983: 4s, {}
+2026-12-06 15:32:45,353 INFO src.models.run: us lm 1984: 4s, {}
+2026-12-06 15:32:45,382 INFO src.models.run: us lm 1985: 4s, {}
+2026-12-06 15:32:45,416 INFO src.models.run: us lm 1986: 4s, {}
+2026-12-06 15:32:45,465 INFO src.models.run: us lm 1987: 4s, {}
+2026-12-06 15:32:45,509 INFO src.models.run: us lm 1988: 4s, {}
+2026-12-06 15:32:50,338 INFO src.models.run: us lm 1989: 5s, {}
+2026-12-06 15:32:50,557 INFO src.models.run: us lm 1990: 5s, {}
+2026-12-06 15:32:50,831 INFO src.models.run: us lm 1991: 5s, {}
+2026-12-06 15:32:51,326 INFO src.models.run: us lm 1992: 6s, {}
+2026-12-06 15:32:51,628 INFO src.models.run: us lm 1993: 6s, {}
+2026-12-06 15:32:51,824 INFO src.models.run: us lm 1994: 6s, {}
+2026-12-06 15:32:51,887 INFO src.models.run: us lm 1995: 6s, {}
+2026-12-06 15:32:52,007 INFO src.models.run: us lm 1996: 6s, {}
+2026-12-06 15:32:57,338 INFO src.models.run: us lm 1997: 6s, {}
+2026-12-06 15:32:57,831 INFO src.models.run: us lm 1998: 6s, {}
+2026-12-06 15:32:58,168 INFO src.models.run: us lm 1999: 7s, {}
+2026-12-06 15:32:59,310 INFO src.models.run: us lm 2000: 7s, {}
+2026-12-06 15:33:00,001 INFO src.models.run: us lm 2001: 8s, {}
+2026-12-06 15:33:00,288 INFO src.models.run: us lm 2002: 8s, {}
+2026-12-06 15:33:00,389 INFO src.models.run: us lm 2003: 8s, {}
+2026-12-06 15:33:00,999 INFO src.models.run: us lm 2004: 8s, {}
+2026-12-06 15:33:06,373 INFO src.models.run: us lm 2005: 8s, {}
+2026-12-06 15:33:06,613 INFO src.models.run: us lm 2006: 8s, {}
+2026-12-06 15:33:07,107 INFO src.models.run: us lm 2007: 8s, {}
+2026-12-06 15:33:07,973 INFO src.models.run: us lm 2008: 8s, {}
+2026-12-06 15:33:09,198 INFO src.models.run: us lm 2009: 9s, {}
+2026-12-06 15:33:09,372 INFO src.models.run: us lm 2010: 9s, {}
+2026-12-06 15:33:09,682 INFO src.models.run: us lm 2011: 9s, {}
+2026-12-06 15:33:10,317 INFO src.models.run: us lm 2012: 9s, {}
+2026-12-06 15:33:14,874 INFO src.models.run: us lm 2013: 8s, {}
+2026-12-06 15:33:15,036 INFO src.models.run: us lm 2014: 8s, {}
+2026-12-06 15:33:15,124 INFO src.models.run: us lm 2015: 7s, {}
+2026-12-06 15:33:15,455 INFO src.models.run: us lm 2016: 7s, {}
+2026-12-06 15:33:15,967 INFO src.models.run: us lm 2017: 7s, {}
+2026-12-06 15:33:16,033 INFO src.models.run: us lm 2018: 6s, {}
+2026-12-06 15:33:16,202 INFO src.models.run: us lm 2019: 6s, {}
+2026-12-06 15:33:16,850 INFO src.models.run: us enet: 39 of 39 years to fit
+2026-12-06 15:33:59,840 INFO src.models.run: us enet 1981: 43s, {'alpha': 0.03359818286283781, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:33:59,936 INFO src.models.run: us enet 1982: 42s, {'alpha': 0.002976351441631319, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:34:00,001 INFO src.models.run: us enet 1983: 40s, {'alpha': 0.0011288378916846883, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:34:00,055 INFO src.models.run: us enet 1984: 40s, {'alpha': 0.0006951927961775605, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:34:01,902 INFO src.models.run: us enet 1985: 45s, {'alpha': 0.0011288378916846883, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:34:08,824 INFO src.models.run: us enet 1986: 52s, {'alpha': 0.007847599703514606, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:34:16,129 INFO src.models.run: us enet 1987: 59s, {'alpha': 0.03359818286283781, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:34:17,930 INFO src.models.run: us enet 1988: 61s, {'alpha': 0.002976351441631319, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:34:56,638 INFO src.models.run: us enet 1989: 59s, {'alpha': 0.08858667904100823, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:35:00,010 INFO src.models.run: us enet 1990: 63s, {'alpha': 0.007847599703514606, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:35:00,094 INFO src.models.run: us enet 1991: 59s, {'alpha': 0.0011288378916846883, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:35:00,154 INFO src.models.run: us enet 1992: 58s, {'alpha': 0.0001, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:35:01,959 INFO src.models.run: us enet 1993: 60s, {'alpha': 0.0001, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:35:14,599 INFO src.models.run: us enet 1994: 65s, {'alpha': 0.0001623776739188721, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:35:23,969 INFO src.models.run: us enet 1995: 67s, {'alpha': 0.0018329807108324356, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:35:28,747 INFO src.models.run: us enet 1996: 70s, {'alpha': 0.0018329807108324356, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:36:08,449 INFO src.models.run: us enet 1997: 71s, {'alpha': 0.0001, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:36:12,686 INFO src.models.run: us enet 1998: 75s, {'alpha': 0.007847599703514606, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:36:12,774 INFO src.models.run: us enet 1999: 73s, {'alpha': 0.012742749857031334, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:36:12,850 INFO src.models.run: us enet 2000: 71s, {'alpha': 0.0018329807108324356, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:36:14,840 INFO src.models.run: us enet 2001: 72s, {'alpha': 0.012742749857031334, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:36:27,460 INFO src.models.run: us enet 2002: 72s, {'alpha': 0.615848211066026, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:36:34,318 INFO src.models.run: us enet 2003: 70s, {'alpha': 0.05455594781168514, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:36:38,498 INFO src.models.run: us enet 2004: 69s, {'alpha': 0.05455594781168514, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:37:16,386 INFO src.models.run: us enet 2005: 68s, {'alpha': 0.03359818286283781, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:37:17,591 INFO src.models.run: us enet 2006: 66s, {'alpha': 0.05455594781168514, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:37:17,654 INFO src.models.run: us enet 2007: 65s, {'alpha': 0.007847599703514606, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:37:19,525 INFO src.models.run: us enet 2008: 66s, {'alpha': 0.08858667904100823, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:37:25,039 INFO src.models.run: us enet 2009: 70s, {'alpha': 0.0001, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:37:37,443 INFO src.models.run: us enet 2010: 70s, {'alpha': 0.0006951927961775605, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:37:39,380 INFO src.models.run: us enet 2011: 65s, {'alpha': 0.03359818286283781, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:37:49,516 INFO src.models.run: us enet 2012: 71s, {'alpha': 0.615848211066026, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:38:26,832 INFO src.models.run: us enet 2013: 70s, {'alpha': 0.03359818286283781, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:38:27,043 INFO src.models.run: us enet 2014: 70s, {'alpha': 0.0206913808111479, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:38:27,068 INFO src.models.run: us enet 2015: 63s, {'alpha': 0.03359818286283781, 'l1_ratio': 1.0, 'convergence_warnings': 0}
+2026-12-06 15:38:27,093 INFO src.models.run: us enet 2016: 64s, {'alpha': 0.05455594781168514, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:38:27,118 INFO src.models.run: us enet 2017: 61s, {'alpha': 0.00042813323987193956, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:38:28,835 INFO src.models.run: us enet 2018: 51s, {'alpha': 0.23357214690901212, 'l1_ratio': 0.0, 'convergence_warnings': 0}
+2026-12-06 15:38:28,857 INFO src.models.run: us enet 2019: 49s, {'alpha': 0.05455594781168514, 'l1_ratio': 0.5, 'convergence_warnings': 0}
+2026-12-06 15:38:29,513 INFO src.models.run: us rf: 39 of 39 years to fit
+2026-12-06 15:41:04,498 INFO src.models.run: us rf 1981: 155s, {'max_depth': 10, 'max_features': 30, 'n_trees': 10}
+2026-12-06 15:43:48,798 INFO src.models.run: us rf 1982: 164s, {'max_depth': 10, 'max_features': 40, 'n_trees': 300}
+2026-12-06 15:46:38,180 INFO src.models.run: us rf 1983: 169s, {'max_depth': 10, 'max_features': 20, 'n_trees': 500}
+2026-12-06 15:49:33,139 INFO src.models.run: us rf 1984: 175s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 15:52:39,045 INFO src.models.run: us rf 1985: 186s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 15:56:00,862 INFO src.models.run: us rf 1986: 202s, {'max_depth': 10, 'max_features': 30, 'n_trees': 50}
+2026-12-06 15:59:36,927 INFO src.models.run: us rf 1987: 216s, {'max_depth': 6, 'max_features': 20, 'n_trees': 200}
+2026-12-06 16:03:27,539 INFO src.models.run: us rf 1988: 231s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 16:07:31,949 INFO src.models.run: us rf 1989: 244s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 16:11:45,748 INFO src.models.run: us rf 1990: 254s, {'max_depth': 10, 'max_features': 20, 'n_trees': 200}
+2026-12-06 16:16:11,270 INFO src.models.run: us rf 1991: 265s, {'max_depth': 10, 'max_features': 40, 'n_trees': 500}
+2026-12-06 16:20:48,664 INFO src.models.run: us rf 1992: 277s, {'max_depth': 10, 'max_features': 40, 'n_trees': 50}
+2026-12-06 16:25:35,855 INFO src.models.run: us rf 1993: 287s, {'max_depth': 10, 'max_features': 40, 'n_trees': 25}
+2026-12-06 16:30:34,173 INFO src.models.run: us rf 1994: 298s, {'max_depth': 10, 'max_features': 40, 'n_trees': 200}
+2026-12-06 16:35:32,102 INFO src.models.run: us rf 1995: 298s, {'max_depth': 10, 'max_features': 20, 'n_trees': 500}
+2026-12-06 16:40:31,638 INFO src.models.run: us rf 1996: 300s, {'max_depth': 10, 'max_features': 40, 'n_trees': 25}
+2026-12-06 16:45:39,717 INFO src.models.run: us rf 1997: 308s, {'max_depth': 10, 'max_features': 30, 'n_trees': 200}
+2026-12-06 16:50:53,585 INFO src.models.run: us rf 1998: 314s, {'max_depth': 6, 'max_features': 20, 'n_trees': 500}
+2026-12-06 16:56:14,364 INFO src.models.run: us rf 1999: 321s, {'max_depth': 10, 'max_features': 20, 'n_trees': 100}
+2026-12-06 17:01:41,515 INFO src.models.run: us rf 2000: 327s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 17:07:11,426 INFO src.models.run: us rf 2001: 330s, {'max_depth': 4, 'max_features': 40, 'n_trees': 10}
+2026-12-06 17:12:44,206 INFO src.models.run: us rf 2002: 333s, {'max_depth': 10, 'max_features': 40, 'n_trees': 500}
+2026-12-06 17:18:19,216 INFO src.models.run: us rf 2003: 335s, {'max_depth': 6, 'max_features': 20, 'n_trees': 500}
+2026-12-06 17:23:52,615 INFO src.models.run: us rf 2004: 333s, {'max_depth': 10, 'max_features': 30, 'n_trees': 500}
+2026-12-06 17:29:22,527 INFO src.models.run: us rf 2005: 330s, {'max_depth': 4, 'max_features': 30, 'n_trees': 10}
+2026-12-06 17:34:50,539 INFO src.models.run: us rf 2006: 328s, {'max_depth': 2, 'max_features': 30, 'n_trees': 500}
+2026-12-06 17:40:17,691 INFO src.models.run: us rf 2007: 327s, {'max_depth': 10, 'max_features': 40, 'n_trees': 200}
+2026-12-06 17:45:44,577 INFO src.models.run: us rf 2008: 327s, {'max_depth': 10, 'max_features': 20, 'n_trees': 500}
+2026-12-06 17:51:10,344 INFO src.models.run: us rf 2009: 326s, {'max_depth': 10, 'max_features': 20, 'n_trees': 10}
+2026-12-06 17:56:38,334 INFO src.models.run: us rf 2010: 328s, {'max_depth': 10, 'max_features': 40, 'n_trees': 200}
+2026-12-06 18:02:07,035 INFO src.models.run: us rf 2011: 329s, {'max_depth': 4, 'max_features': 30, 'n_trees': 100}
+2026-12-06 18:07:39,677 INFO src.models.run: us rf 2012: 333s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 18:13:13,963 INFO src.models.run: us rf 2013: 334s, {'max_depth': 10, 'max_features': 20, 'n_trees': 500}
+2026-12-06 18:18:47,488 INFO src.models.run: us rf 2014: 334s, {'max_depth': 10, 'max_features': 20, 'n_trees': 200}
+2026-12-06 18:24:17,581 INFO src.models.run: us rf 2015: 330s, {'max_depth': 8, 'max_features': 20, 'n_trees': 10}
+2026-12-06 18:29:43,904 INFO src.models.run: us rf 2016: 326s, {'max_depth': 10, 'max_features': 20, 'n_trees': 500}
+2026-12-06 18:35:02,298 INFO src.models.run: us rf 2017: 318s, {'max_depth': 10, 'max_features': 20, 'n_trees': 300}
+2026-12-06 18:40:12,418 INFO src.models.run: us rf 2018: 310s, {'max_depth': 10, 'max_features': 20, 'n_trees': 50}
+2026-12-06 18:45:15,151 INFO src.models.run: us rf 2019: 303s, {'max_depth': 10, 'max_features': 30, 'n_trees': 25}
+2026-12-06 18:45:15,818 INFO src.models.run: us gbrt: 39 of 39 years to fit
+2026-12-06 18:48:01,744 INFO src.models.run: us gbrt 1981: 166s, {'max_depth': 2, 'learning_rate': 0.1, 'n_trees': 446}
+2026-12-06 18:50:53,397 INFO src.models.run: us gbrt 1982: 172s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 324}
+2026-12-06 18:53:47,487 INFO src.models.run: us gbrt 1983: 174s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 500}
+2026-12-06 18:56:42,889 INFO src.models.run: us gbrt 1984: 175s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 476}
+2026-12-06 18:59:43,398 INFO src.models.run: us gbrt 1985: 180s, {'max_depth': 3, 'learning_rate': 0.1, 'n_trees': 486}
+2026-12-06 19:02:54,568 INFO src.models.run: us gbrt 1986: 191s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 478}
+2026-12-06 19:06:15,039 INFO src.models.run: us gbrt 1987: 200s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 14}
+2026-12-06 19:09:43,525 INFO src.models.run: us gbrt 1988: 208s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 500}
+2026-12-06 19:13:23,254 INFO src.models.run: us gbrt 1989: 220s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 500}
+2026-12-06 19:14:34,991 INFO src.models.run: us gbrt 1990: 72s, {'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 363}
+2026-12-06 19:15:49,893 INFO src.models.run: us gbrt 1991: 75s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 205}
+2026-12-06 19:17:08,405 INFO src.models.run: us gbrt 1992: 78s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 358}
+2026-12-06 19:18:29,804 INFO src.models.run: us gbrt 1993: 81s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 417}
+2026-12-06 19:19:54,852 INFO src.models.run: us gbrt 1994: 85s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 500}
+2026-12-06 19:21:21,351 INFO src.models.run: us gbrt 1995: 86s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 430}
+2026-12-06 19:22:54,589 INFO src.models.run: us gbrt 1996: 93s, {'max_depth': 3, 'learning_rate': 0.1, 'n_trees': 234}
+2026-12-06 19:24:31,423 INFO src.models.run: us gbrt 1997: 97s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 497}
+2026-12-06 19:26:10,469 INFO src.models.run: us gbrt 1998: 99s, {'max_depth': 2, 'learning_rate': 0.01, 'n_trees': 494}
+2026-12-06 19:27:52,784 INFO src.models.run: us gbrt 1999: 102s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 329}
+2026-12-06 19:29:37,383 INFO src.models.run: us gbrt 2000: 105s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 374}
+2026-12-06 19:31:23,941 INFO src.models.run: us gbrt 2001: 107s, {'max_depth': 1, 'learning_rate': 0.1, 'n_trees': 177}
+2026-12-06 19:33:13,177 INFO src.models.run: us gbrt 2002: 109s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 304}
+2026-12-06 19:35:03,685 INFO src.models.run: us gbrt 2003: 110s, {'max_depth': 4, 'learning_rate': 0.01, 'n_trees': 199}
+2026-12-06 19:36:52,945 INFO src.models.run: us gbrt 2004: 109s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 334}
+2026-12-06 19:38:43,584 INFO src.models.run: us gbrt 2005: 111s, {'max_depth': 1, 'learning_rate': 0.05, 'n_trees': 85}
+2026-12-06 19:40:34,700 INFO src.models.run: us gbrt 2006: 111s, {'max_depth': 2, 'learning_rate': 0.05, 'n_trees': 26}
+2026-12-06 19:42:27,711 INFO src.models.run: us gbrt 2007: 113s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 471}
+2026-12-06 19:44:20,255 INFO src.models.run: us gbrt 2008: 113s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 16}
+2026-12-06 19:46:13,002 INFO src.models.run: us gbrt 2009: 113s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 441}
+2026-12-06 19:48:05,223 INFO src.models.run: us gbrt 2010: 112s, {'max_depth': 4, 'learning_rate': 0.1, 'n_trees': 500}
+2026-12-06 19:49:57,400 INFO src.models.run: us gbrt 2011: 112s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 379}
+2026-12-06 19:51:49,615 INFO src.models.run: us gbrt 2012: 112s, {'max_depth': 3, 'learning_rate': 0.1, 'n_trees': 125}
+2026-12-06 19:53:41,378 INFO src.models.run: us gbrt 2013: 112s, {'max_depth': 5, 'learning_rate': 0.05, 'n_trees': 463}
+2026-12-06 19:55:30,944 INFO src.models.run: us gbrt 2014: 110s, {'max_depth': 5, 'learning_rate': 0.01, 'n_trees': 168}
+2026-12-06 19:57:18,822 INFO src.models.run: us gbrt 2015: 108s, {'max_depth': 1, 'learning_rate': 0.01, 'n_trees': 307}
+2026-12-06 19:59:04,187 INFO src.models.run: us gbrt 2016: 105s, {'max_depth': 5, 'learning_rate': 0.01, 'n_trees': 150}
+2026-12-06 20:00:46,545 INFO src.models.run: us gbrt 2017: 102s, {'max_depth': 4, 'learning_rate': 0.1, 'n_trees': 497}
+2026-12-06 20:02:26,202 INFO src.models.run: us gbrt 2018: 100s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 477}
+2026-12-06 20:04:03,884 INFO src.models.run: us gbrt 2019: 98s, {'max_depth': 5, 'learning_rate': 0.1, 'n_trees': 496}
+2026-12-06 20:04:04,508 INFO src.models.run: us nn1: 39 of 39 years to fit
+2026-12-06 20:06:26,266 INFO src.models.run: us nn1 1981: 140s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:06:28,124 INFO src.models.run: us nn1 1982: 141s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:06:28,149 INFO src.models.run: us nn1 1983: 101s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:06:28,173 INFO src.models.run: us nn1 1984: 129s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:06:28,197 INFO src.models.run: us nn1 1985: 131s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:06:51,576 INFO src.models.run: us nn1 1986: 165s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:06:51,603 INFO src.models.run: us nn1 1987: 148s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:06:59,538 INFO src.models.run: us nn1 1988: 173s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:07:52,194 INFO src.models.run: us nn1 1989: 124s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:09:07,951 INFO src.models.run: us nn1 1990: 172s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:09:22,716 INFO src.models.run: us nn1 1991: 185s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:10:18,680 INFO src.models.run: us nn1 1992: 232s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:10:48,483 INFO src.models.run: us nn1 1993: 260s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:10:48,511 INFO src.models.run: us nn1 1994: 227s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:10:50,192 INFO src.models.run: us nn1 1995: 239s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:11:25,832 INFO src.models.run: us nn1 1996: 266s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:12:21,472 INFO src.models.run: us nn1 1997: 269s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:12:46,051 INFO src.models.run: us nn1 1998: 218s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:12:51,897 INFO src.models.run: us nn1 1999: 209s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:15:03,721 INFO src.models.run: us nn1 2000: 285s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:15:03,752 INFO src.models.run: us nn1 2001: 229s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:15:03,784 INFO src.models.run: us nn1 2002: 230s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:15:03,814 INFO src.models.run: us nn1 2003: 207s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:15:41,382 INFO src.models.run: us nn1 2004: 255s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:15:41,412 INFO src.models.run: us nn1 2005: 197s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:17:39,148 INFO src.models.run: us nn1 2006: 293s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:18:34,078 INFO src.models.run: us nn1 2007: 342s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:18:45,753 INFO src.models.run: us nn1 2008: 274s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:19:28,170 INFO src.models.run: us nn1 2009: 311s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:20:01,986 INFO src.models.run: us nn1 2010: 323s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:20:05,664 INFO src.models.run: us nn1 2011: 302s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:20:17,241 INFO src.models.run: us nn1 2012: 278s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:20:17,266 INFO src.models.run: us nn1 2013: 237s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:21:05,459 INFO src.models.run: us nn1 2014: 206s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:22:11,279 INFO src.models.run: us nn1 2015: 217s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:22:32,992 INFO src.models.run: us nn1 2016: 227s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:23:35,739 INFO src.models.run: us nn1 2017: 247s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:23:38,217 INFO src.models.run: us nn1 2018: 240s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:23:50,778 INFO src.models.run: us nn1 2019: 229s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:23:51,415 INFO src.models.run: us nn2: 39 of 39 years to fit
+2026-12-06 20:26:17,026 INFO src.models.run: us nn2 1981: 145s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:26:17,051 INFO src.models.run: us nn2 1982: 143s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:26:17,076 INFO src.models.run: us nn2 1983: 128s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:26:17,102 INFO src.models.run: us nn2 1984: 130s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:26:22,522 INFO src.models.run: us nn2 1985: 151s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:27:06,930 INFO src.models.run: us nn2 1986: 195s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:27:06,954 INFO src.models.run: us nn2 1987: 154s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:27:06,982 INFO src.models.run: us nn2 1988: 167s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:28:33,932 INFO src.models.run: us nn2 1989: 154s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:29:17,033 INFO src.models.run: us nn2 1990: 195s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:29:53,923 INFO src.models.run: us nn2 1991: 219s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:30:10,631 INFO src.models.run: us nn2 1992: 233s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:30:29,108 INFO src.models.run: us nn2 1993: 247s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:30:35,294 INFO src.models.run: us nn2 1994: 250s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:30:35,320 INFO src.models.run: us nn2 1995: 219s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:31:04,493 INFO src.models.run: us nn2 1996: 237s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:33:16,959 INFO src.models.run: us nn2 1997: 283s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:34:12,003 INFO src.models.run: us nn2 1998: 295s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:34:12,033 INFO src.models.run: us nn2 1999: 227s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:34:50,050 INFO src.models.run: us nn2 2000: 279s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:36:06,662 INFO src.models.run: us nn2 2001: 349s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:36:06,690 INFO src.models.run: us nn2 2002: 312s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:36:06,721 INFO src.models.run: us nn2 2003: 243s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:36:06,752 INFO src.models.run: us nn2 2004: 290s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:37:05,772 INFO src.models.run: us nn2 2005: 229s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:39:23,593 INFO src.models.run: us nn2 2006: 342s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:41:01,619 INFO src.models.run: us nn2 2007: 410s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:41:01,646 INFO src.models.run: us nn2 2008: 290s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:41:10,468 INFO src.models.run: us nn2 2009: 380s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:43:19,887 INFO src.models.run: us nn2 2010: 458s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:43:19,917 INFO src.models.run: us nn2 2011: 356s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:43:19,943 INFO src.models.run: us nn2 2012: 331s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:43:19,967 INFO src.models.run: us nn2 2013: 368s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:43:19,990 INFO src.models.run: us nn2 2014: 228s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:43:55,736 INFO src.models.run: us nn2 2015: 268s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:45:09,565 INFO src.models.run: us nn2 2016: 248s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:45:45,988 INFO src.models.run: us nn2 2017: 275s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:46:25,263 INFO src.models.run: us nn2 2018: 287s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:46:50,663 INFO src.models.run: us nn2 2019: 300s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:46:51,343 INFO src.models.run: us nn3: 39 of 39 years to fit
+2026-12-06 20:49:32,947 INFO src.models.run: us nn3 1981: 161s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:49:43,140 INFO src.models.run: us nn3 1982: 172s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:49:43,168 INFO src.models.run: us nn3 1983: 144s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:49:43,194 INFO src.models.run: us nn3 1984: 159s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:50:11,819 INFO src.models.run: us nn3 1985: 200s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:50:52,888 INFO src.models.run: us nn3 1986: 241s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:50:52,912 INFO src.models.run: us nn3 1987: 175s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:50:52,939 INFO src.models.run: us nn3 1988: 212s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:52:11,508 INFO src.models.run: us nn3 1989: 175s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:53:10,126 INFO src.models.run: us nn3 1990: 219s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:53:25,570 INFO src.models.run: us nn3 1991: 233s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:53:59,417 INFO src.models.run: us nn3 1992: 256s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:54:50,585 INFO src.models.run: us nn3 1993: 304s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:55:02,799 INFO src.models.run: us nn3 1994: 291s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:55:02,826 INFO src.models.run: us nn3 1995: 267s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:55:25,123 INFO src.models.run: us nn3 1996: 272s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:57:42,307 INFO src.models.run: us nn3 1997: 331s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:58:39,426 INFO src.models.run: us nn3 1998: 329s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 20:58:39,454 INFO src.models.run: us nn3 1999: 263s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 20:59:34,548 INFO src.models.run: us nn3 2000: 335s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:03:24,218 INFO src.models.run: us nn3 2001: 514s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:03:24,246 INFO src.models.run: us nn3 2002: 322s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:03:24,273 INFO src.models.run: us nn3 2003: 273s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:03:24,300 INFO src.models.run: us nn3 2004: 390s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:03:24,328 INFO src.models.run: us nn3 2005: 308s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:04:19,867 INFO src.models.run: us nn3 2006: 391s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:06:49,324 INFO src.models.run: us nn3 2007: 490s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:06:49,351 INFO src.models.run: us nn3 2008: 390s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:06:49,379 INFO src.models.run: us nn3 2009: 380s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:08:19,308 INFO src.models.run: us nn3 2010: 486s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:09:57,847 INFO src.models.run: us nn3 2011: 483s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:09:57,872 INFO src.models.run: us nn3 2012: 313s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:09:57,897 INFO src.models.run: us nn3 2013: 336s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:09:57,920 INFO src.models.run: us nn3 2014: 273s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:11:30,751 INFO src.models.run: us nn3 2015: 335s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:11:30,774 INFO src.models.run: us nn3 2016: 274s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:11:30,796 INFO src.models.run: us nn3 2017: 273s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:13:27,135 INFO src.models.run: us nn3 2018: 323s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:13:44,882 INFO src.models.run: us nn3 2019: 325s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:13:45,462 INFO src.models.run: us nn4: 39 of 39 years to fit
+2026-12-06 21:17:05,587 INFO src.models.run: us nn4 1981: 200s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:17:05,613 INFO src.models.run: us nn4 1982: 185s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:17:05,640 INFO src.models.run: us nn4 1983: 169s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:17:05,665 INFO src.models.run: us nn4 1984: 164s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:17:44,560 INFO src.models.run: us nn4 1985: 239s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:18:22,047 INFO src.models.run: us nn4 1986: 276s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:18:22,074 INFO src.models.run: us nn4 1987: 192s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:18:22,097 INFO src.models.run: us nn4 1988: 248s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:19:53,849 INFO src.models.run: us nn4 1989: 204s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:20:31,499 INFO src.models.run: us nn4 1990: 237s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:22:11,645 INFO src.models.run: us nn4 1991: 321s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:22:26,435 INFO src.models.run: us nn4 1992: 329s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:22:31,669 INFO src.models.run: us nn4 1993: 326s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:23:38,997 INFO src.models.run: us nn4 1994: 354s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:23:39,030 INFO src.models.run: us nn4 1995: 288s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:23:39,061 INFO src.models.run: us nn4 1996: 309s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:26:42,769 INFO src.models.run: us nn4 1997: 409s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:26:42,797 INFO src.models.run: us nn4 1998: 316s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:27:45,106 INFO src.models.run: us nn4 1999: 333s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:28:37,851 INFO src.models.run: us nn4 2000: 371s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:30:15,895 INFO src.models.run: us nn4 2001: 464s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:30:15,921 INFO src.models.run: us nn4 2002: 413s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:30:15,947 INFO src.models.run: us nn4 2003: 301s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:30:15,974 INFO src.models.run: us nn4 2004: 376s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:30:57,712 INFO src.models.run: us nn4 2005: 310s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:33:10,960 INFO src.models.run: us nn4 2006: 388s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:37:09,435 INFO src.models.run: us nn4 2007: 564s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:37:09,462 INFO src.models.run: us nn4 2008: 433s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:37:09,488 INFO src.models.run: us nn4 2009: 335s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:38:06,901 INFO src.models.run: us nn4 2010: 512s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:38:33,685 INFO src.models.run: us nn4 2011: 519s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:38:33,710 INFO src.models.run: us nn4 2012: 442s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:38:33,739 INFO src.models.run: us nn4 2013: 440s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:39:22,661 INFO src.models.run: us nn4 2014: 372s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:39:43,484 INFO src.models.run: us nn4 2015: 330s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:41:03,815 INFO src.models.run: us nn4 2016: 319s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:41:57,451 INFO src.models.run: us nn4 2017: 288s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:42:29,966 INFO src.models.run: us nn4 2018: 292s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:43:57,690 INFO src.models.run: us nn4 2019: 351s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:43:58,287 INFO src.models.run: us nn5: 39 of 39 years to fit
+2026-12-06 21:48:29,406 INFO src.models.run: us nn5 1981: 271s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:48:29,431 INFO src.models.run: us nn5 1982: 226s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:48:29,464 INFO src.models.run: us nn5 1983: 187s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:48:29,492 INFO src.models.run: us nn5 1984: 194s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:48:45,772 INFO src.models.run: us nn5 1985: 287s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 21:49:23,306 INFO src.models.run: us nn5 1986: 325s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:49:23,335 INFO src.models.run: us nn5 1987: 266s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:49:23,364 INFO src.models.run: us nn5 1988: 287s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:50:53,647 INFO src.models.run: us nn5 1989: 228s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:51:52,900 INFO src.models.run: us nn5 1990: 280s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:52:08,505 INFO src.models.run: us nn5 1991: 264s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:54:03,086 INFO src.models.run: us nn5 1992: 337s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:54:22,042 INFO src.models.run: us nn5 1993: 353s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:56:43,632 INFO src.models.run: us nn5 1994: 478s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:56:43,660 INFO src.models.run: us nn5 1995: 374s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:56:43,686 INFO src.models.run: us nn5 1996: 409s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:59:58,930 INFO src.models.run: us nn5 1997: 545s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:59:58,960 INFO src.models.run: us nn5 1998: 424s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 21:59:58,995 INFO src.models.run: us nn5 1999: 359s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:01:11,268 INFO src.models.run: us nn5 2000: 428s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:04:55,749 INFO src.models.run: us nn5 2001: 634s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:04:55,775 INFO src.models.run: us nn5 2002: 549s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:04:55,802 INFO src.models.run: us nn5 2003: 377s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:04:55,832 INFO src.models.run: us nn5 2004: 441s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:04:55,863 INFO src.models.run: us nn5 2005: 390s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:06:46,702 INFO src.models.run: us nn5 2006: 470s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:09:16,210 INFO src.models.run: us nn5 2007: 557s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:09:37,800 INFO src.models.run: us nn5 2008: 506s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:10:50,813 INFO src.models.run: us nn5 2009: 501s, {'l1': 1e-05, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:13:07,584 INFO src.models.run: us nn5 2010: 543s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:14:19,499 INFO src.models.run: us nn5 2011: 610s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:14:19,525 INFO src.models.run: us nn5 2012: 448s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:14:19,552 INFO src.models.run: us nn5 2013: 521s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:14:19,575 INFO src.models.run: us nn5 2014: 407s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:15:23,196 INFO src.models.run: us nn5 2015: 367s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:15:49,162 INFO src.models.run: us nn5 2016: 371s, {'l1': 0.001, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:17:11,988 INFO src.models.run: us nn5 2017: 381s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+2026-12-06 22:19:02,396 INFO src.models.run: us nn5 2018: 417s, {'l1': 0.001, 'lr': 0.001, 'seeds': 10}
+2026-12-06 22:19:33,485 INFO src.models.run: us nn5 2019: 386s, {'l1': 1e-05, 'lr': 0.01, 'seeds': 10}
+done; forecasts in C:\Users\Adrian\Desktop\MiF\AI for Finance\ML_Betas_Capstone\outputs\forecasts
+EXIT=0 END 2026-12-06 22:19:34 ELAPSED=554 min
